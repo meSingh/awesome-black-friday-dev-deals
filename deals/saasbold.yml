@@ -1,0 +1,11 @@
+name: SaaSBold
+url: https://pimjo.com/black-friday-cyber-monday-deal
+category: Starter kits
+discount: 50% off all plans
+code: BLFCM2026
+starts: 2026-11-29
+ends: 2026-12-01
+description: Next.js SaaS boilerplate with sign-in, Stripe and Lemon Squeezy payments, admin and user dashboards and a Prisma database.
+image:
+logo:
+relation: No relation
