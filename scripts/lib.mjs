@@ -58,7 +58,9 @@ const BANNED = [
   { reason: 'crypto or get-rich schemes', re: /\b(airdrops?|presale|pre-sale|token sale|memecoins?|shitcoins?|pump (and|&) dump|guaranteed (returns?|profits?|income)|double your (money|crypto|bitcoin)|forex signals?|trading signals?|passive income bot|mlm|ponzi|yield farming|staking rewards|nft (drop|mint))\b/i },
 ];
 
-const today = () => new Date().toISOString().slice(0, 10);
+// A day is over once it is over everywhere: the date in UTC-12, the last time zone on earth.
+// So a deal is never shown as ended while it can still be bought somewhere.
+export const today = () => new Date(Date.now() - 12 * 3600 * 1000).toISOString().slice(0, 10);
 
 /** Collapse to one safe line of plain text. Applied to every stored field. */
 export function clean(value, max = 200) {

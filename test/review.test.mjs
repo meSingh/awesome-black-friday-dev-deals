@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseIssueForm, fieldsFromForm, isFormSubmission, parseDealFile, fieldsFromFile, dealFromFile, serializeDeal, DEAL_FILE, DEAL_TEMPLATE, submitUrl, review, checkUrl, clean, md, checkDiscount, comment, sniffImage, utm } from '../scripts/lib.mjs';
+import { parseIssueForm, fieldsFromForm, isFormSubmission, parseDealFile, fieldsFromFile, dealFromFile, serializeDeal, DEAL_FILE, DEAL_TEMPLATE, submitUrl, review, checkUrl, clean, md, checkDiscount, comment, sniffImage, utm, today, status } from '../scripts/lib.mjs';
 
 // The tests describe a submission by the old form headings; this writes it as a deal file.
 const KEY = { 'Product name': 'name', 'Deal URL': 'url', Category: 'category', Discount: 'discount', 'Coupon code': 'code', 'Start date': 'starts', 'End date': 'ends', 'What is it': 'description', 'Your relation to the product': 'relation', 'Image link': 'image', 'Logo link': 'logo' };
@@ -227,4 +227,15 @@ test('an end date that looks like a date but is not one is asked about', () => {
 
 test('a deal with no end date that starts after the sale window is turned down', () => {
   assert.equal(run({ 'Start date': '2027-01-15', 'End date': '' }).verdict, 'reject');
+});
+test('a day ends when it has ended everywhere (UTC-12)', () => {
+  const real = Date.now;
+  try {
+    Date.now = () => Date.parse('2026-12-02T11:59:00Z');
+    assert.equal(today(), '2026-12-01');
+    assert.equal(status({ ends: '2026-12-01' }, today()), 'live');
+    Date.now = () => Date.parse('2026-12-02T12:00:00Z');
+    assert.equal(today(), '2026-12-02');
+    assert.equal(status({ ends: '2026-12-01' }, today()), 'ended');
+  } finally { Date.now = real; }
 });
