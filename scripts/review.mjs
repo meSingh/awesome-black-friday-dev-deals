@@ -22,7 +22,7 @@
 // it is ever passed to a shell. Issue text is untrusted in the same way and handled the same way.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { parseDealFile, fieldsFromFile, parseIssueForm, fieldsFromForm, isFormSubmission, review, checkUrl, comment, editsOnlyGenerated, SITE_URL, sniffImage, MAX_IMAGE_BYTES, MAX_DEAL_FILE_BYTES, DEAL_FILE, CATEGORIES } from './lib.mjs';
+import { parseDealFile, fieldsFromFile, parseIssueForm, fieldsFromForm, isFormSubmission, review, checkUrl, comment, editsOnlyGenerated, today, SITE_URL, sniffImage, MAX_IMAGE_BYTES, MAX_DEAL_FILE_BYTES, DEAL_FILE, CATEGORIES } from './lib.mjs';
 import { readDeals, writeDeal } from './deals.mjs';
 
 const root = new URL('..', import.meta.url);
@@ -243,7 +243,7 @@ async function decide() {
   prs = prs.slice(0, MAX_PER_RUN);
 
   const actions = [];
-  const now = new Date().toISOString().slice(0, 10);
+  const now = today();
   for (const pr of prs) {
     const user = pr.user?.login ?? '';
     const files = await gh(`/repos/${REPO}/pulls/${pr.number}/files?per_page=100`);

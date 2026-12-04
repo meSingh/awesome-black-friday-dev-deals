@@ -1,12 +1,12 @@
 // Generates the README tables and data/site.json (what the website reads) from the files in deals/.
 // Run: node scripts/build.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
-import { CATEGORIES, YEAR, BLACK_FRIDAY, CYBER_MONDAY, md, status, shortDate, anchor, utm, submitUrl } from './lib.mjs';
+import { today, CATEGORIES, YEAR, BLACK_FRIDAY, CYBER_MONDAY, md, status, shortDate, anchor, utm, submitUrl } from './lib.mjs';
 import { readDeals } from './deals.mjs';
 
 const root = new URL('..', import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), 'utf8');
-const now = new Date().toISOString().slice(0, 10);
+const now = today();
 
 const REPO = 'meSingh/awesome-black-friday-dev-deals';
 const deals = readDeals();
