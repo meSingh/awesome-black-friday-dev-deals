@@ -5,9 +5,10 @@ discount: 30% off first invoice on yearly (CYBER)
 code: CYBER
 starts: 2026-12-03
 ends: 2026-12-31
-description: Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace.
-image:
-logo:
-relation: I built it
-added: 2026-12-03
+description: Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace
+image: https://www.taskade.com/static_images/taskade-genesis-mascot-2026.png
+logo: https://www.taskade.com/static_images/taskade-mascot-2026-180.png
+relation: I built it or work on it
+added: 2026-12-04
 submitter: johnxie
+source: #131
