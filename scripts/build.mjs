@@ -35,6 +35,15 @@ for (const c of CATEGORIES) {
   );
 }
 
+// Deals that have ended stay in the README, in their own table under the live ones.
+const ended = deals.filter((d) => status(d, now) === 'ended');
+ended.sort((a, b) => (b.ends || '').localeCompare(a.ends || '') || a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+if (ended.length) toc.push(`- [Deals you missed](#deals-you-missed): these have ended`);
+const missed = ended.length
+  ? `## Deals you missed\n\nThese offers have ended.\n\n| Product | What it is | Deal | Ended |\n|---|---|---|---|\n` +
+    ended.map((d) => `| [${md(d.name)}](${link(d)}) | ${md(d.description)} | ${md(d.discount)} | ${d.ends ? shortDate(d.ends).replace(/ /g, '&nbsp;') : ''} |`).join('\n')
+  : '';
+
 const stats = `**${shown.length} ${shown.length === 1 ? 'deal' : 'deals'} and counting** · last updated ${shortDate(now)} ${YEAR}`;
 const block = (name, body) => `<!-- ${name}:start -->\n${body}\n<!-- ${name}:end -->`;
 const swap = (text, name, body) => {
@@ -48,8 +57,10 @@ readme = swap(readme, 'stats', stats);
 readme = readme.replace(/\]\(https:\/\/github\.com\/[^)\s]+\/new\/main\/deals\?[^)\s]*\)/g, () => `](${submitUrl(REPO)})`);
 readme = swap(readme, 'toc', toc.join('\n') || '_No deals yet. Yours could be the first._');
 readme = swap(readme, 'deals', sections.join('\n\n') || '_No deals yet. Yours could be the first._');
+readme = swap(readme, 'ended', missed);
 writeFileSync(new URL('README.md', root), readme);
 
+const entry = ({ id, name, url, category, discount, code, starts, ends, description, added, own, image, logo, noutm }) => ({ id, name, url, category, discount, code, starts, ends, description, added, ...(own ? { own: true } : {}), ...(image ? { image } : {}), ...(logo ? { logo } : {}), ...(noutm ? { noutm: true } : {}) });
 const site = {
   year: YEAR,
   blackFriday: BLACK_FRIDAY,
@@ -58,7 +69,8 @@ const site = {
   submit: `https://github.com/${REPO}/issues/new?template=submit-deal.yml`,
   submitPr: submitUrl(REPO),
   categories: CATEGORIES.filter((c) => shown.some((d) => d.category === c.id)).map(({ id, name }) => ({ id, name })),
-  deals: shown.map(({ id, name, url, category, discount, code, starts, ends, description, added, own, image, logo, noutm }) => ({ id, name, url, category, discount, code, starts, ends, description, added, ...(own ? { own: true } : {}), ...(image ? { image } : {}), ...(logo ? { logo } : {}), ...(noutm ? { noutm: true } : {}) })),
+  deals: shown.map(entry),
+  ended: ended.map(entry),
 };
 writeFileSync(new URL('data/site.json', root), JSON.stringify(site, null, 1) + '\n');
 console.log(`Built README and data/site.json: ${shown.length} live or upcoming, ${deals.length - shown.length} ended.`);

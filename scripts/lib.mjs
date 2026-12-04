@@ -525,10 +525,30 @@ export function shareText(deal) {
  * @param {{repo:string, site?:string, user?:string}} ctx
  * `action.kind` is 'pr' for a pull request and 'issue' for the form.
  */
+/** Files the build writes. A pull request that changes only these is a deal sent the wrong way. */
+const GENERATED = ['README.md', 'data/site.json'];
+export const editsOnlyGenerated = (files) => files.length > 0 && files.every((f) => GENERATED.includes(f.filename));
+
 export function comment(action, { repo, site = SITE_URL, user = '' }) {
   const viaPr = action.kind === 'pr';
   const repoUrl = `https://github.com/${repo}`;
   const hi = login(user);
+
+  if (action.verdict === 'readme') {
+    return [
+      `${hi}thanks for sending this in. 👋 The tables in the README are built from the files in \`deals/\`, so a change to the README itself can't be merged. Each deal is one small file instead.`,
+      '',
+      '**To get your deal listed**',
+      '',
+      `1. Open [Add your deal](${submitUrl(repo)}). GitHub opens a new file with the lines laid out.`,
+      '2. Rename it after your product, for example `acme-cli.yml`, and fill it in.',
+      '3. Click **Commit changes**, then **Create pull request**.',
+      '',
+      `Not into Git? [Fill in this form](${repoUrl}/issues/new?template=submit-deal.yml) and the file is written for you.`,
+      '',
+      `Once your new pull request is open, you can close this one. The details are in [CONTRIBUTING.md](${repoUrl}/blob/main/CONTRIBUTING.md).`,
+    ].join('\n');
+  }
 
   if (action.verdict === 'approve') {
     const d = action.deal;

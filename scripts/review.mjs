@@ -22,7 +22,7 @@
 // it is ever passed to a shell. Issue text is untrusted in the same way and handled the same way.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { parseDealFile, fieldsFromFile, parseIssueForm, fieldsFromForm, isFormSubmission, review, checkUrl, comment, SITE_URL, sniffImage, MAX_IMAGE_BYTES, MAX_DEAL_FILE_BYTES, DEAL_FILE, CATEGORIES } from './lib.mjs';
+import { parseDealFile, fieldsFromFile, parseIssueForm, fieldsFromForm, isFormSubmission, review, checkUrl, comment, editsOnlyGenerated, SITE_URL, sniffImage, MAX_IMAGE_BYTES, MAX_DEAL_FILE_BYTES, DEAL_FILE, CATEGORIES } from './lib.mjs';
 import { readDeals, writeDeal } from './deals.mjs';
 
 const root = new URL('..', import.meta.url);
@@ -32,6 +32,7 @@ const TOKEN = process.env.GITHUB_TOKEN;
 const LABEL = 'deal-submission';
 const OK_LABEL = 'maintainer-ok';
 const MAX_PER_RUN = 40;
+const MAINTAINERS = ['OWNER', 'MEMBER', 'COLLABORATOR'];
 // Empty until the website is released; then set it to https://dev.express/black-friday/
 const SITE = process.env.SITE_URL || SITE_URL;
 
@@ -246,8 +247,15 @@ async function decide() {
   for (const pr of prs) {
     const user = pr.user?.login ?? '';
     const files = await gh(`/repos/${REPO}/pulls/${pr.number}/files?per_page=100`);
-    // A pull request that touches no deal file is not a submission; it is the maintainer's to handle.
-    if (!files.some((f) => f.filename.startsWith('deals/'))) { console.log(`#${pr.number}: not a deal submission, left alone`); continue; }
+    // A deal added straight to the README gets a reply on how to send it as a file. The
+    // maintainer's own README changes, and anything else that touches no deal file, are left alone.
+    if (!files.some((f) => f.filename.startsWith('deals/'))) {
+      if (editsOnlyGenerated(files) && !MAINTAINERS.includes(pr.author_association)) {
+        actions.push({ kind: 'pr', number: pr.number, user, sha: pr.head.sha, verdict: 'readme', reasons: [], name: '' });
+        console.log(`#${pr.number}: changes only the README, replied with how to submit`);
+      } else console.log(`#${pr.number}: not a deal submission, left alone`);
+      continue;
+    }
 
     const action = { kind: 'pr', number: pr.number, user, sha: pr.head.sha, verdict: 'needs-info', reasons: [], name: '' };
     const only = files.length === 1 ? files[0] : null;
@@ -339,7 +347,7 @@ function finalize() {
 
 async function notify({ quietApprove = false } = {}) {
   const actions = readActions();
-  const labelFor = { approve: 'approved', reject: 'rejected', hold: 'needs-maintainer', 'needs-info': 'needs-info' };
+  const labelFor = { approve: 'approved', reject: 'rejected', hold: 'needs-maintainer', 'needs-info': 'needs-info', readme: 'needs-info' };
   for (const a of actions) {
     const body = comment(a, { repo: REPO, site: SITE, user: a.user });
     const mark = `<!-- deals-bot:${createHash('sha256').update(a.verdict + body).digest('hex').slice(0, 16)} -->`;
