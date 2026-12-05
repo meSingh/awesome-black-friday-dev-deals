@@ -2,7 +2,7 @@
  "year": 2026,
  "blackFriday": "2026-11-27",
  "cyberMonday": "2026-11-30",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "submit": "https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=submit-deal.yml",
  "submitPr": "https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A",
  "categories": [
@@ -66,18 +66,6 @@
    "starts": "2026-11-17",
    "ends": "2026-12-10",
    "description": "Utility APIs for email validation, IP geolocation, phone validation and company enrichment",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "academind",
-   "name": "Academind",
-   "url": "https://academind.com/",
-   "category": "learn",
-   "discount": "A year of All Access for $199 (was $249)",
-   "code": "",
-   "starts": "",
-   "ends": "2026-12-04",
-   "description": "Video courses on web development, cloud and agentic software development",
    "added": "2026-11-26"
   },
   {
@@ -156,34 +144,6 @@
    "image": "https://www.beehiiv.com/black-friday-2026/og.png"
   },
   {
-   "id": "bordfeed",
-   "name": "Bordfeed",
-   "url": "https://bordfeed.com/black-friday",
-   "category": "dev",
-   "discount": "50% off the first 3 months on Pro, Max or Ultra",
-   "code": "BFCM50",
-   "starts": "2026-11-27",
-   "ends": "2026-12-04",
-   "description": "Job data API with 500,000+ live jobs from company hiring pages, refreshed nightly, by REST API, webhooks, email digests or MCP for ChatGPT and Claude",
-   "added": "2026-11-27",
-   "image": "https://bordfeed.com/marketing/og/black-friday.png",
-   "logo": "https://bordfeed.com/icon-192.png"
-  },
-  {
-   "id": "checkview",
-   "name": "CheckView",
-   "url": "https://checkview.io/black-friday/",
-   "category": "dev",
-   "discount": "Essentials plan at $19 a month, locked for life",
-   "code": "BF26LIFE",
-   "starts": "2026-11-23",
-   "ends": "2026-12-04",
-   "description": "Automated testing for WordPress forms that checks submissions, notification emails and stored entries",
-   "added": "2026-11-28",
-   "image": "https://checkview.io/wp-content/uploads/checkview-black-friday-2026-social.jpg",
-   "logo": "https://checkview.io/apple-touch-icon.png"
-  },
-  {
    "id": "chemicloud",
    "name": "ChemiCloud",
    "url": "https://chemicloud.com/black-friday-web-hosting-deals",
@@ -209,18 +169,6 @@
    "description": "A keyboard-first, open source clipboard history manager for Mac",
    "added": "2026-11-27",
    "image": "https://clipbook.app/images/og-image.png"
-  },
-  {
-   "id": "cloudways",
-   "name": "Cloudways",
-   "url": "https://www.cloudways.com/blog/thanksgiving-black-friday-cyber-monday-deal/",
-   "category": "hosting",
-   "discount": "80% off the first 2 months for new customers",
-   "code": "BFCM802",
-   "starts": "2026-11-05",
-   "ends": "2026-12-04",
-   "description": "Managed cloud hosting for PHP and WordPress apps on DigitalOcean, AWS and Google Cloud servers",
-   "added": "2026-11-27"
   },
   {
    "id": "craft",
@@ -498,20 +446,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "krevaya",
-   "name": "Krevaya",
-   "url": "https://krevaya.com/black-friday/",
-   "category": "marketing",
-   "discount": "Lifetime from $199 (first 100 buyers) or 30% off first year",
-   "code": "",
-   "starts": "2026-11-26",
-   "ends": "2026-12-04",
-   "description": "Design social posts (images, carousels, videos) in a layered editor and schedule them to 34 channels from one calendar",
-   "added": "2026-11-27",
-   "image": "https://krevaya.com/marketing/social/studio-screencast-20261022.jpg",
-   "logo": "https://krevaya.com/apple-icon.png?52105469b8647efb"
-  },
-  {
    "id": "krisp",
    "name": "Krisp",
    "url": "https://krisp.ai/pricing/",
@@ -534,18 +468,6 @@
    "ends": "2026-12-07",
    "description": "Browser-based hands-on labs for Linux, DevOps, cybersecurity, and cloud",
    "added": "2026-11-27"
-  },
-  {
-   "id": "linux-foundation-education",
-   "name": "Linux Foundation Education",
-   "url": "https://training.linuxfoundation.org/",
-   "category": "learn",
-   "discount": "Up to 65% off training and certifications",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-12-04",
-   "description": "Training courses and certifications such as CKA, CKAD and Linux system administration",
-   "added": "2026-11-26"
   },
   {
    "id": "lottiefiles",
@@ -647,18 +569,6 @@
    "added": "2026-12-04"
   },
   {
-   "id": "namecheap",
-   "name": "Namecheap",
-   "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
-   "category": "hosting",
-   "discount": "Up to 99% off new domain registrations",
-   "code": "THEGAMESTLD26",
-   "starts": "2026-11-28",
-   "ends": "2026-12-04",
-   "description": "A domain registrar that also sells shared hosting, managed WordPress, email and SSL certificates",
-   "added": "2026-11-28"
-  },
-  {
    "id": "nuntly",
    "name": "Nuntly",
    "url": "https://nuntly.com/black-friday",
@@ -720,20 +630,6 @@
    "description": "Software that runs Windows, Linux and other operating systems in virtual machines on a Mac",
    "added": "2026-11-28",
    "logo": "https://www.parallels.com/static/pl/typo3conf/ext/prls_theme/Resources/Public/theme/res/img/favicon/apple-touch-icon.png"
-  },
-  {
-   "id": "piccalilli",
-   "name": "Piccalilli",
-   "url": "https://piccalil.li/black-friday/",
-   "category": "learn",
-   "discount": "50% off all courses",
-   "code": "",
-   "starts": "2026-11-23",
-   "ends": "2026-12-04",
-   "description": "Independent front-end courses on CSS, JavaScript and UI design, taught by working designers and developers",
-   "added": "2026-11-29",
-   "image": "https://piccalil.li/images/ads/black-friday-launch-social-share.png",
-   "logo": "https://piccalil.li/favicons/apple-touch-icon.png"
   },
   {
    "id": "pictory",
@@ -898,18 +794,6 @@
    "image": "https://screensage.pro/images/og.png"
   },
   {
-   "id": "se-ranking",
-   "name": "SE Ranking",
-   "url": "https://seranking.com/",
-   "category": "marketing",
-   "discount": "Extra 20% off annual plans and add-ons",
-   "code": "",
-   "starts": "",
-   "ends": "2026-12-04",
-   "description": "SEO platform for rank tracking, site audits, keyword research and AI search visibility",
-   "added": "2026-11-26"
-  },
-  {
    "id": "securing-laravel",
    "name": "Securing Laravel",
    "url": "https://securinglaravel.com/black-friday",
@@ -984,19 +868,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "sidekick",
-   "name": "Sidekick",
-   "url": "https://heysidekick.app/black-friday/",
-   "category": "desktop",
-   "discount": "33% off Premium, $6 once instead of $9",
-   "code": "BLACKFRIDAY",
-   "starts": "",
-   "ends": "2026-12-04",
-   "description": "Mac app that keeps your Google Tasks on screen, floating over whatever you are working on",
-   "added": "2026-11-26",
-   "own": true
-  },
-  {
    "id": "ssojet",
    "name": "SSOJet",
    "url": "https://ssojet.com/blog/black-friday-deals",
@@ -1021,18 +892,6 @@
    "added": "2026-11-28",
    "image": "https://assets.standardnotes.com/media/SN-Icon-500.png",
    "logo": "https://standardnotes.com/apple-touch-icon.png"
-  },
-  {
-   "id": "startup-buffer",
-   "name": "Startup Buffer",
-   "url": "https://startupbuffer.com/promote",
-   "category": "marketing",
-   "discount": "50% off homepage features",
-   "code": "",
-   "starts": "2026-11-26",
-   "ends": "2026-12-04",
-   "description": "A startup directory with 33,000+ listings, where homepage features put a product in front of people browsing new startups",
-   "added": "2026-11-26"
   },
   {
    "id": "synthesia",
@@ -1176,18 +1035,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "xcloud",
-   "name": "xCloud",
-   "url": "https://xcloud.host/deal",
-   "category": "hosting",
-   "discount": "Up to 77% off lifetime panel, up to 65% off Cloud VPS",
-   "code": "",
-   "starts": "",
-   "ends": "2026-12-04",
-   "description": "Server control panel and managed cloud VPS hosting for WordPress and web apps",
-   "added": "2026-11-26"
-  },
-  {
    "id": "zero-to-mastery",
    "name": "Zero To Mastery",
    "url": "https://zerotomastery.io/",
@@ -1201,6 +1048,159 @@
   }
  ],
  "ended": [
+  {
+   "id": "academind",
+   "name": "Academind",
+   "url": "https://academind.com/",
+   "category": "learn",
+   "discount": "A year of All Access for $199 (was $249)",
+   "code": "",
+   "starts": "",
+   "ends": "2026-12-04",
+   "description": "Video courses on web development, cloud and agentic software development",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "bordfeed",
+   "name": "Bordfeed",
+   "url": "https://bordfeed.com/black-friday",
+   "category": "dev",
+   "discount": "50% off the first 3 months on Pro, Max or Ultra",
+   "code": "BFCM50",
+   "starts": "2026-11-27",
+   "ends": "2026-12-04",
+   "description": "Job data API with 500,000+ live jobs from company hiring pages, refreshed nightly, by REST API, webhooks, email digests or MCP for ChatGPT and Claude",
+   "added": "2026-11-27",
+   "image": "https://bordfeed.com/marketing/og/black-friday.png",
+   "logo": "https://bordfeed.com/icon-192.png"
+  },
+  {
+   "id": "checkview",
+   "name": "CheckView",
+   "url": "https://checkview.io/black-friday/",
+   "category": "dev",
+   "discount": "Essentials plan at $19 a month, locked for life",
+   "code": "BF26LIFE",
+   "starts": "2026-11-23",
+   "ends": "2026-12-04",
+   "description": "Automated testing for WordPress forms that checks submissions, notification emails and stored entries",
+   "added": "2026-11-28",
+   "image": "https://checkview.io/wp-content/uploads/checkview-black-friday-2026-social.jpg",
+   "logo": "https://checkview.io/apple-touch-icon.png"
+  },
+  {
+   "id": "cloudways",
+   "name": "Cloudways",
+   "url": "https://www.cloudways.com/blog/thanksgiving-black-friday-cyber-monday-deal/",
+   "category": "hosting",
+   "discount": "80% off the first 2 months for new customers",
+   "code": "BFCM802",
+   "starts": "2026-11-05",
+   "ends": "2026-12-04",
+   "description": "Managed cloud hosting for PHP and WordPress apps on DigitalOcean, AWS and Google Cloud servers",
+   "added": "2026-11-27"
+  },
+  {
+   "id": "krevaya",
+   "name": "Krevaya",
+   "url": "https://krevaya.com/black-friday/",
+   "category": "marketing",
+   "discount": "Lifetime from $199 (first 100 buyers) or 30% off first year",
+   "code": "",
+   "starts": "2026-11-26",
+   "ends": "2026-12-04",
+   "description": "Design social posts (images, carousels, videos) in a layered editor and schedule them to 34 channels from one calendar",
+   "added": "2026-11-27",
+   "image": "https://krevaya.com/marketing/social/studio-screencast-20261022.jpg",
+   "logo": "https://krevaya.com/apple-icon.png?52105469b8647efb"
+  },
+  {
+   "id": "linux-foundation-education",
+   "name": "Linux Foundation Education",
+   "url": "https://training.linuxfoundation.org/",
+   "category": "learn",
+   "discount": "Up to 65% off training and certifications",
+   "code": "",
+   "starts": "2026-11-27",
+   "ends": "2026-12-04",
+   "description": "Training courses and certifications such as CKA, CKAD and Linux system administration",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "namecheap",
+   "name": "Namecheap",
+   "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+   "category": "hosting",
+   "discount": "Up to 99% off new domain registrations",
+   "code": "THEGAMESTLD26",
+   "starts": "2026-11-28",
+   "ends": "2026-12-04",
+   "description": "A domain registrar that also sells shared hosting, managed WordPress, email and SSL certificates",
+   "added": "2026-11-28"
+  },
+  {
+   "id": "piccalilli",
+   "name": "Piccalilli",
+   "url": "https://piccalil.li/black-friday/",
+   "category": "learn",
+   "discount": "50% off all courses",
+   "code": "",
+   "starts": "2026-11-23",
+   "ends": "2026-12-04",
+   "description": "Independent front-end courses on CSS, JavaScript and UI design, taught by working designers and developers",
+   "added": "2026-11-29",
+   "image": "https://piccalil.li/images/ads/black-friday-launch-social-share.png",
+   "logo": "https://piccalil.li/favicons/apple-touch-icon.png"
+  },
+  {
+   "id": "se-ranking",
+   "name": "SE Ranking",
+   "url": "https://seranking.com/",
+   "category": "marketing",
+   "discount": "Extra 20% off annual plans and add-ons",
+   "code": "",
+   "starts": "",
+   "ends": "2026-12-04",
+   "description": "SEO platform for rank tracking, site audits, keyword research and AI search visibility",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "sidekick",
+   "name": "Sidekick",
+   "url": "https://heysidekick.app/black-friday/",
+   "category": "desktop",
+   "discount": "33% off Premium, $6 once instead of $9",
+   "code": "BLACKFRIDAY",
+   "starts": "",
+   "ends": "2026-12-04",
+   "description": "Mac app that keeps your Google Tasks on screen, floating over whatever you are working on",
+   "added": "2026-11-26",
+   "own": true
+  },
+  {
+   "id": "startup-buffer",
+   "name": "Startup Buffer",
+   "url": "https://startupbuffer.com/promote",
+   "category": "marketing",
+   "discount": "50% off homepage features",
+   "code": "",
+   "starts": "2026-11-26",
+   "ends": "2026-12-04",
+   "description": "A startup directory with 33,000+ listings, where homepage features put a product in front of people browsing new startups",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "xcloud",
+   "name": "xCloud",
+   "url": "https://xcloud.host/deal",
+   "category": "hosting",
+   "discount": "Up to 77% off lifetime panel, up to 65% off Cloud VPS",
+   "code": "",
+   "starts": "",
+   "ends": "2026-12-04",
+   "description": "Server control panel and managed cloud VPS hosting for WordPress and web apps",
+   "added": "2026-11-26"
+  },
   {
    "id": "cometapi",
    "name": "CometAPI",
