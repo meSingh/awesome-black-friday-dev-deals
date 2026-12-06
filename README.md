@@ -8,7 +8,7 @@ Black Friday 2026 deals on AI and developer tools.
 Grab a code, save some money, get back to building.
 
 <!-- stats:start -->
-**78 deals and counting** · last updated 5 Dec 2026
+**76 deals and counting** · last updated 6 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-black-friday-dev-deals)** · **[Browse on dev.express](https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026)**
@@ -45,7 +45,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 ## Categories
 
 <!-- toc:start -->
-- [AI tools](#ai-tools) (6): Coding assistants, model APIs, agents, AI app builders
+- [AI tools](#ai-tools) (5): Coding assistants, model APIs, agents, AI app builders
 - [AI video, image and voice](#ai-video-image-and-voice) (8): Video, image and voice generation, with or without an API
 - [Developer tools](#developer-tools) (8): Editors, Git, APIs, testing, debugging, monitoring
 - [Hosting and cloud](#hosting-and-cloud) (6): VPS, serverless, CDN, domains, deployment
@@ -55,7 +55,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [SEO and marketing](#seo-and-marketing) (3): SEO, analytics, social and messaging tools
 - [Courses and books](#courses-and-books) (9): Courses, books and certifications for engineers
 - [Productivity](#productivity) (5): Tasks, notes, meetings, focus
-- [Mac and desktop apps](#mac-and-desktop-apps) (13): Utilities a developer keeps open all day
+- [Mac and desktop apps](#mac-and-desktop-apps) (12): Utilities a developer keeps open all day
 - [Security](#security) (4): Scanning, secrets, sign-in, privacy
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
@@ -69,7 +69,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [Base44](https://base44.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI app builder that generates full web apps with backend and hosting from prompts | **30% off** with code `BASE30` |  | [Get&nbsp;the&nbsp;deal](https://base44.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [ProWritingAid](https://prowritingaid.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Grammar checker and AI writing editor for long-form text and manuscripts | **50% off Premium and Premium Pro** |  | [Get&nbsp;the&nbsp;deal](https://prowritingaid.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Taskade](https://www.taskade.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace | **30% off first invoice on yearly (CYBER)** with code `CYBER` | 3&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.taskade.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
-| [TypingMind](https://www.typingmind.com/buy?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Chat UI for ChatGPT, Claude, Gemini and other AI models with your own API keys, with MCP, plugins, AI agents and local chat storage | **60% off Lifetime Premium ($198 to $79)** with code `BLACKFRIDAY2026` | 2&nbsp;Nov&nbsp;to&nbsp;5&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.typingmind.com/buy?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Whizi](https://whizi.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation, file chat and research, on web, iOS and Android | **30% off the first year of yearly plans** | 24&nbsp;Nov&nbsp;to&nbsp;24&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://whizi.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 
 ## AI video, image and voice
@@ -178,7 +177,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [ClipBook](https://clipbook.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A keyboard-first, open source clipboard history manager for Mac | **50% off, $7.49 instead of $14.99** with code `BLACK26` | 27&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://clipbook.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Craft](https://www.craft.do/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Native app for notes, docs and tasks on Mac, iPhone and iPad, with whiteboards, publish to web, AI tool connections and BYOK | **40% off yearly Plus and Family, kept at every renewal** with code `BLACKFRIDAY26-A` | 16&nbsp;Nov&nbsp;to&nbsp;9&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.craft.do/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
-| [DockGroups](https://dockgroups.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac app that adds app groups to the Dock and opens or closes a whole group at once | **25% off Pro, $7.49 instead of $9.99** with code `3V97KSM1` | 27&nbsp;Nov&nbsp;to&nbsp;5&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://dockgroups.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [iStat Menus](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac system monitor that puts CPU, GPU, memory, disk, network, sensor and battery stats in the menu bar | **50% off iStat Menus and Pinwheel** |  | [Get&nbsp;the&nbsp;deal](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Once Upon Your Mac bundle](https://unclutterapp.com/bundle/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Black Friday bundle of 12 indie Mac apps, including Unclutter, Moom, DaisyDisk, BetterZip, TextSniper and Default Folder X | **75% off 12 Mac apps as a bundle, $59.99** |  | [Get&nbsp;the&nbsp;deal](https://unclutterapp.com/bundle/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Parallels Desktop](https://www.parallels.com/products/desktop/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Software that runs Windows, Linux and other operating systems in virtual machines on a Mac | **Up to 50% off Parallels Desktop licenses** |  | [Get&nbsp;the&nbsp;deal](https://www.parallels.com/products/desktop/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
@@ -211,6 +209,8 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [DockGroups](https://dockgroups.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac app that adds app groups to the Dock and opens or closes a whole group at once | 25% off Pro, $7.49 instead of $9.99 | 5&nbsp;Dec |
+| [TypingMind](https://www.typingmind.com/buy?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Chat UI for ChatGPT, Claude, Gemini and other AI models with your own API keys, with MCP, plugins, AI agents and local chat storage | 60% off Lifetime Premium ($198 to $79) | 5&nbsp;Dec |
 | [Academind](https://academind.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Video courses on web development, cloud and agentic software development | A year of All Access for $199 (was $249) | 4&nbsp;Dec |
 | [Bordfeed](https://bordfeed.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Job data API with 500,000+ live jobs from company hiring pages, refreshed nightly, by REST API, webhooks, email digests or MCP for ChatGPT and Claude | 50% off the first 3 months on Pro, Max or Ultra | 4&nbsp;Dec |
 | [CheckView](https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Automated testing for WordPress forms that checks submissions, notification emails and stored entries | Essentials plan at $19 a month, locked for life | 4&nbsp;Dec |
