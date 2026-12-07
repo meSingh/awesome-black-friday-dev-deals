@@ -44,7 +44,7 @@ const missed = ended.length
     ended.map((d) => `| [${md(d.name)}](${link(d)}) | ${md(d.description)} | ${md(d.discount)} | ${d.ends ? shortDate(d.ends).replace(/ /g, '&nbsp;') : ''} |`).join('\n')
   : '';
 
-const stats = `**${shown.length} ${shown.length === 1 ? 'deal' : 'deals'} and counting** · last updated ${shortDate(now)} ${YEAR}`;
+const stats = `**${shown.length} ${shown.length === 1 ? 'deal' : 'deals'}** · last updated ${shortDate(now)} ${YEAR}`;
 const block = (name, body) => `<!-- ${name}:start -->\n${body}\n<!-- ${name}:end -->`;
 const swap = (text, name, body) => {
   const re = new RegExp(`<!-- ${name}:start -->[\\s\\S]*?<!-- ${name}:end -->`);

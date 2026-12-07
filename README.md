@@ -7,7 +7,7 @@
 Black Friday 2026 deals on AI and developer tools.
 
 <!-- stats:start -->
-**72 deals and counting** · last updated 7 Dec 2026
+**72 deals** · last updated 7 Dec 2026
 <!-- stats:end -->
 
 New additions are stopped for this year. Hope you had a great time this Black Friday. See you next year. Submissions open about a month before next Black Friday, so you have plenty of time to list your deals.
