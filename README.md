@@ -7,10 +7,12 @@
 Black Friday 2026 deals on AI and developer tools.
 
 <!-- stats:start -->
-**76 deals and counting** · last updated 6 Dec 2026
+**72 deals and counting** · last updated 7 Dec 2026
 <!-- stats:end -->
 
-**[Add your deal](https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-black-friday-dev-deals)** · **[Browse on dev.express](https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026)**
+New additions are stopped for this year. Hope you had a great time this Black Friday. See you next year. Submissions open about a month before next Black Friday, so you have plenty of time to list your deals.
+
+**[Star the list](https://github.com/meSingh/awesome-black-friday-dev-deals)** · **[Browse on dev.express](https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026)**
 
 </div>
 
@@ -20,7 +22,6 @@ I wanted one place for the Black Friday deals I would use as a developer, so I m
 
 - **It is for people who build.** AI tools, developer tools, hosting, databases, starter kits, courses and books.
 - **Links go straight to the seller.**
-- **Listing yours is free.** It takes about two minutes.
 
 ## Browse them on dev.express
 
@@ -28,16 +29,9 @@ The same deals are easier to get through on the website. Search by name, filter 
 
 <a href="https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026"><img src="assets/site-preview.png" alt="The Black Friday deals page on dev.express: a search box, category filters and a grid of deal cards" width="100%"></a>
 
-## Add your deal
+## Adding a deal
 
-Pick whichever is easier:
-
-- 🔁 **[Send a pull request](https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** (recommended). The link opens a small file with the lines to fill in. Rename it to your product (`acme-cli.yml`), fill it in, then click **Commit changes** and **Create pull request**. GitHub makes your own copy of the list for this, and once it is merged you are listed as a contributor.
-- 🙋 **Or [fill in this form](https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=submit-deal.yml)** and your deal is added for you.
-
-Either way you get a reply. Once it passes, your deal shows up here and on [dev.express](https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026).
-
-A few things are not accepted: general retail such as clothing or watches, gambling, adult content, crypto schemes, shortened or affiliate links, deals that have already ended and duplicates. The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+New additions are stopped for this year. Hope you had a great time this Black Friday. See you next year. Submissions open about a month before next Black Friday, so you have plenty of time to list your deals.
 
 If the list helps you, a star and a share help other developers find it. Your listing never depends on it.
 
@@ -46,15 +40,15 @@ If the list helps you, a star and a share help other developers find it. Your li
 <!-- toc:start -->
 - [AI tools](#ai-tools) (5): Coding assistants, model APIs, agents, AI app builders
 - [AI video, image and voice](#ai-video-image-and-voice) (8): Video, image and voice generation, with or without an API
-- [Developer tools](#developer-tools) (8): Editors, Git, APIs, testing, debugging, monitoring
-- [Hosting and cloud](#hosting-and-cloud) (6): VPS, serverless, CDN, domains, deployment
+- [Developer tools](#developer-tools) (7): Editors, Git, APIs, testing, debugging, monitoring
+- [Hosting and cloud](#hosting-and-cloud) (5): VPS, serverless, CDN, domains, deployment
 - [Email](#email) (6): Sending, testing and email marketing
 - [Design and UI](#design-and-ui) (6): UI kits, components, icons, design tools
 - [Starter kits](#starter-kits) (4): Code templates that get a product shipped sooner
-- [SEO and marketing](#seo-and-marketing) (3): SEO, analytics, social and messaging tools
+- [SEO and marketing](#seo-and-marketing) (2): SEO, analytics, social and messaging tools
 - [Courses and books](#courses-and-books) (9): Courses, books and certifications for engineers
 - [Productivity](#productivity) (5): Tasks, notes, meetings, focus
-- [Mac and desktop apps](#mac-and-desktop-apps) (12): Utilities a developer keeps open all day
+- [Mac and desktop apps](#mac-and-desktop-apps) (11): Utilities a developer keeps open all day
 - [Security](#security) (4): Scanning, secrets, sign-in, privacy
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
@@ -88,7 +82,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [Abstract API](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Utility APIs for email validation, IP geolocation, phone validation and company enrichment | **20% off any plan, monthly or annual** with code `BLACK20` | 17&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
-| [Akev](https://akev.dev/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Open-source tool for inspecting and modifying HTTP(S) traffic, with a one-time-purchase Pro tier | **30% off the Pro licence** with code `BLACKFRIDAY` | Until&nbsp;6&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://akev.dev/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [APXY](https://apxy.dev/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Local HTTP/HTTPS debugging proxy with a CLI and MCP server so coding agents can check the real requests their code sends. macOS and Linux | **30% off APXY Pro, $99 to $69.30 one-time** with code `APXY2026` |  | [Get&nbsp;the&nbsp;deal](https://apxy.dev/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [DevUtils](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester | **60% off all plans** with code `BLACKFRIDAY2026` | 2&nbsp;Nov&nbsp;to&nbsp;30&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [GitKraken](https://www.gitkraken.com/pricing) | Git GUI client plus GitLens for IDEs and related Git tooling | **60% off Pro** |  | [Get&nbsp;the&nbsp;deal](https://www.gitkraken.com/pricing) |
@@ -102,7 +95,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [ChemiCloud](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Web hosting, managed WordPress hosting, reseller hosting and cloud VPS | **Up to 88% off hosting, from $1.49/mo on 36-month plans** | 27&nbsp;Nov&nbsp;to&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [DeployHQ](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Deployment service that builds and ships code from Git repositories to your servers | **50% off for 3 months** |  | [Get&nbsp;the&nbsp;deal](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
-| [EDIS Global](https://www.edisglobal.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A VPS hosting provider with servers in many cities, including Vienna, Warsaw, Sofia and New York | **25% off annual VPS orders at eight locations** with code `EDIS-BF-2026` | 24&nbsp;Nov&nbsp;to&nbsp;6&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.edisglobal.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Hostinger VPS](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | KVM virtual private servers with root access | **Up to 70% off VPS hosting** | 19&nbsp;Oct&nbsp;to&nbsp;14&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [PureVoltage](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | VPS and dedicated server hosting with data centers in New York City and Seattle | **16 GB VPS for $75 a year instead of $120** | 26&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [RackNerd](https://www.racknerd.com/BlackFriday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Budget hosting company offering KVM VPS, shared, reseller hosting and dedicated servers across several data centre locations | **KVM VPS from $15.98 a year, renews at the same price** |  | [Get&nbsp;the&nbsp;deal](https://www.racknerd.com/BlackFriday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
@@ -144,7 +136,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [GrackerAI](https://gracker.ai/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Tracks how a B2B software brand shows up in answers from AI search engines | **20% off** with code `BF2026` | 27&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://gracker.ai/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Pirsch Analytics](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Cookie-free web analytics service with an API, hosted in the EU | **20% off the first monthly or annual payment** with code `BLACKFRIDAY26` | Until&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
-| [Seobility](https://www.seobility.net/en/lp/blackfriday26/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | SEO tool for site audits, rank tracking and backlink monitoring | **60 days of Premium free, then 15% off** with code `blackfriday26ext` | 17&nbsp;Nov&nbsp;to&nbsp;6&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.seobility.net/en/lp/blackfriday26/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 
 ## Courses and books
 
@@ -184,7 +175,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [ScreenSage Pro](https://screensage.pro/bf2026?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac screen recorder for demos and tutorials, with editing, a teleprompter and 3D motion | **46% off the lifetime license, $79.90 instead of $149** | 26&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://screensage.pro/bf2026?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [TablePlus](https://tableplus.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Native database GUI client for relational and NoSQL databases | **25% off** with code `BLACK_FRIDAY_2026` |  | [Get&nbsp;the&nbsp;deal](https://tableplus.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Tangrid](https://tangrid.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac window manager for tiling, snapping and tab grouping, with a window switcher | **25% off** with code `BLACK5D` | 27&nbsp;Nov&nbsp;to&nbsp;11&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://tangrid.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
-| [Tower](https://www.git-tower.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Git client for Mac and Windows | **Up to 50% off Tower Pro and Basic, first year** | Until&nbsp;6&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.git-tower.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 | [Wishbar](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac menu bar app that builds small working widgets from a plain description, using your own ChatGPT or Claude account | **50% off, pay once, from $19** |  | [Get&nbsp;the&nbsp;deal](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |
 
 ## Security
@@ -199,7 +189,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 ---
 
-Add your deal with a [pull request](https://github.com/meSingh/awesome-black-friday-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20Black%20Friday%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-11-27.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A) or [the form](https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=submit-deal.yml). If the list helps you, a [star](https://github.com/meSingh/awesome-black-friday-dev-deals) helps other developers find it.
+New additions are stopped for this year. Hope you had a great time this Black Friday. See you next year. Submissions open about a month before next Black Friday, so you have plenty of time to list your deals. If the list helps you, a [star](https://github.com/meSingh/awesome-black-friday-dev-deals) helps other developers find it.
 
 <!-- ended:start -->
 ## Deals you missed
@@ -208,6 +198,10 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [Akev](https://akev.dev/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Open-source tool for inspecting and modifying HTTP(S) traffic, with a one-time-purchase Pro tier | 30% off the Pro licence | 6&nbsp;Dec |
+| [EDIS Global](https://www.edisglobal.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A VPS hosting provider with servers in many cities, including Vienna, Warsaw, Sofia and New York | 25% off annual VPS orders at eight locations | 6&nbsp;Dec |
+| [Seobility](https://www.seobility.net/en/lp/blackfriday26/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | SEO tool for site audits, rank tracking and backlink monitoring | 60 days of Premium free, then 15% off | 6&nbsp;Dec |
+| [Tower](https://www.git-tower.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Git client for Mac and Windows | Up to 50% off Tower Pro and Basic, first year | 6&nbsp;Dec |
 | [DockGroups](https://dockgroups.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | A Mac app that adds app groups to the Dock and opens or closes a whole group at once | 25% off Pro, $7.49 instead of $9.99 | 5&nbsp;Dec |
 | [TypingMind](https://www.typingmind.com/buy?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Chat UI for ChatGPT, Claude, Gemini and other AI models with your own API keys, with MCP, plugins, AI agents and local chat storage | 60% off Lifetime Premium ($198 to $79) | 5&nbsp;Dec |
 | [Academind](https://academind.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Video courses on web development, cloud and agentic software development | A year of All Access for $199 (was $249) | 4&nbsp;Dec |
@@ -347,7 +341,7 @@ PNG versions are at the same address ending in `.png` and `@2x.png`.
 
 ## How a deal gets listed
 
-Each deal is one small file in [`deals/`](deals). You add yours as a pull request, or fill in the form and the file is written for you. You get a reply on your pull request or issue: listed, or what to fix. The rules are in the open in [`scripts/lib.mjs`](scripts/lib.mjs) if you want to read them.
+New additions are stopped for this year. Hope you had a great time this Black Friday. See you next year. Submissions open about a month before next Black Friday, so you have plenty of time to list your deals.
 
 Deals change, so look at the seller's page before you buy. If one has expired or looks wrong, [tell me here](https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=report-deal.yml).
 

@@ -2,33 +2,7 @@
 
 ## Adding a deal
 
-Each deal is one file in [`deals/`](deals), named after the product: `deals/acme-cli.yml`. There are two ways to add yours:
-
-- **A pull request** that adds the file. This is the recommended way: you are listed as a contributor once it is merged.
-- **The [Submit a deal](https://github.com/meSingh/awesome-black-friday-dev-deals/issues/new?template=submit-deal.yml) form.** You fill in the same details and the file is written for you.
-
-The quick way: use the **[Add your deal](README.md#add-your-deal)** link in the README. GitHub opens a new file with the lines already laid out. Rename it, fill it in, click **Commit changes**, then **Create pull request**. If you do not have write access, GitHub forks the list for you first.
-
-```yaml
-name: Acme CLI
-url: https://acme.dev/black-friday
-category: Developer tools
-discount: 40% off annual plans
-code: BF26
-starts: 2026-11-27
-ends: 2026-12-02
-description: A command line tool that deploys containers to your own servers
-image:
-logo:
-relation: I built it
-```
-
-- One pull request, one new file, nothing else changed.
-- The file name is lowercase letters, digits and dashes, ending in `.yml`.
-- Each value stays on its own line. Leave `code`, `image` and `logo` empty if you have none.
-- `relation` is one of: `I built it`, `I use it`, `No relation`.
-
-Please do not edit `README.md` or `data/site.json`: both are written from the files in `deals/`.
+New additions are stopped for this year. Hope you had a great time this Black Friday. See you next year. Submissions open about a month before next Black Friday, so you have plenty of time to list your deals.
 
 ## The rules
 
