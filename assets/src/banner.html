@@ -1,41 +1,57 @@
-<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!doctype html><html data-default="black-friday"><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <style>
-.b{background:#131110;color:#fbf3e6}
-.l{position:absolute;left:56px;top:84px;width:720px}
-.pt{display:inline-flex;align-items:center;gap:18px;background:#ff7a1a;color:#131110;padding:22px 34px 18px 78px;border-radius:22px;transform:rotate(-2.5deg);clip-path:polygon(48px 0,100% 0,100% 100%,48px 100%,0 50%);position:relative;font:800 92px/.9 'Bricolage Grotesque',sans-serif;letter-spacing:-.045em;white-space:nowrap}
-.pt::before{content:"";position:absolute;left:40px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:#131110}
-.yr{position:absolute;left:560px;top:74px;font:800 34px/1 'JetBrains Mono',monospace;background:#ffd166;color:#131110;padding:10px 14px;border-radius:10px;transform:rotate(5deg)}
-.pun{margin:34px 0 0;display:flex;align-items:center;gap:14px;font:800 38px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
-.pun i{font:800 20px/1 'JetBrains Mono',monospace;font-style:normal;background:#ff4f93;color:#131110;padding:8px 10px;border-radius:8px}
-.pun s{text-decoration-thickness:4px;text-decoration-color:#ff7a1a;color:#857a6e}
-.s{margin-top:40px;font-weight:500;font-size:34px;line-height:1.2;letter-spacing:-.01em;color:#cfc4b6;max-width:600px}
-.s b{font-weight:800;color:#fbf3e6}
-.win{position:absolute;right:56px;top:112px;width:420px;background:#201c1a;border:3px solid #fbf3e6;border-radius:16px;box-shadow:10px 10px 0 #ff4f93;transform:rotate(1.5deg)}
-.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:3px solid #fbf3e6;font:700 14px/1 'JetBrains Mono',monospace}
-.bar i{width:12px;height:12px;border-radius:50%;border:2.5px solid #fbf3e6}.bar span{margin-left:8px}
-.tc{padding:14px 20px 18px;font:700 17px/1.85 'JetBrains Mono',monospace;white-space:pre}
-.p{color:#ff7a1a}.m{color:#9b8e80}.cur{display:inline-block;width:11px;height:20px;background:#fbf3e6;vertical-align:-4px}
-.by{margin-top:18px;font:700 19px/1 'JetBrains Mono',monospace;color:#ff7a1a}.gl{position:absolute;right:26px;bottom:8px;width:132px;height:132px;transform:rotate(6deg)}
-.og{height:640px}.og .gl{width:170px;height:170px;right:40px;bottom:30px}.og .l{top:190px}.og .pt{font-size:104px}.og .yr{left:630px;top:162px;font-size:38px}.og .pun{font-size:44px;margin-top:44px}.og .s{font-size:40px;max-width:640px}.og .win{top:250px;right:48px}.og .x{display:none}
-/* Padded and rounded so the card sits clear of the page edge on GitHub's light and dark themes: banner.html?t=light */
-.gl{z-index:2}.w .gl{right:44px;bottom:22px}.w{display:inline-block;padding:28px;background:#0d1117}.w.light{background:#ffffff}
-.w .b{border-radius:26px;box-shadow:0 0 0 1px rgba(255,255,255,.07)}.w.light .b{box-shadow:none}
+/* Big lettering on the left, Glyph large on the right, one small line and the address along the bottom.
+   banner.html?v=christmas | new-year | general | black-friday, and &t=light for GitHub's light theme. */
+.w{display:inline-block;padding:28px;background:#0d1117}.w.light{background:#fff}
+.b{width:1280px;height:400px;border-radius:26px;background:#131110;color:#fbf3e6;box-shadow:0 0 0 1px rgba(255,255,255,.07);
+ --fg:#fbf3e6;--mute:#cfc4b6;--addr:#ff7a1a;--butter:#ffd166}
+.light .b{background:#fbf3e6;color:#131110;box-shadow:inset 0 0 0 2px #efe2cf;--fg:#131110;--mute:#5c5249;--addr:#d65a00;--butter:#f0a400}
+.t1{position:absolute;left:76px;top:52px;font:800 150px/.86 'Bricolage Grotesque',sans-serif;letter-spacing:-.055em;white-space:nowrap}
+.t1 span{display:block}.t1 .dd{color:#ff7a1a}
+.t1.one{top:96px;font-size:176px}
+.yr{position:absolute;font:800 32px/1 'JetBrains Mono',monospace;background:#ffd166;color:#131110;padding:9px 13px;border-radius:10px;transform:rotate(6deg)}
+.light .yr{box-shadow:0 6px 14px -6px rgba(90,60,20,.35)}
+.yr[hidden]{display:none}
+.ln{position:absolute;left:80px;bottom:50px;display:flex;align-items:baseline;gap:24px;font:700 26px/1 'Bricolage Grotesque',sans-serif;color:var(--mute)}
+.addr{font:700 20px/1 'JetBrains Mono',monospace;color:var(--addr)}
+.gl{position:absolute;right:76px;top:50%;width:300px;height:300px;margin-top:-150px;transform:rotate(6deg)}
+.c{color:var(--fg)}.cb{color:var(--butter)}
 </style>
 <div class="w" id="w"><div class="b" id="b">
- <img class="gl" src="glyph-bf.svg" alt="">
- <span class="c" style="left:22px;top:14px;font-size:28px;color:#ff4f93;transform:rotate(-14deg)">%</span>
- <span class="c" style="left:760px;top:20px;font-size:26px;color:#ffd166;transform:rotate(12deg)">{ }</span>
- <span class="c x" style="left:744px;top:338px;font-size:32px;color:#ffd166;transform:rotate(18deg)">%</span>
- <span class="sq x" style="left:700px;top:296px;background:#ff4f93;transform:rotate(20deg)"></span>
- <span class="dot" style="left:26px;bottom:26px;background:#ffd166"></span>
- <span class="dot" style="right:30px;top:26px;background:#ff7a1a"></span>
- 
- <div class="l"><div class="pt">Black Friday</div><div class="s"><b>AI and developer tools.</b></div><div class="by">dev.express/black-friday</div></div>
- <div class="yr">2026</div>
- <div class="win"><div class="bar"><i></i><i></i><i></i><span>~/deals</span></div><div class="tc"><span class="p">$</span> deals --discount=max
-<span class="m">&gt;</span> coffee is still full price, sorry
-<span class="p">$</span> <span class="cur"></span></div></div>
+ <div id="deco"></div>
+ <div class="t1" id="t1"></div>
+ <div class="yr" id="yr"></div>
+ <div class="ln"><span>AI and developer tools.</span><span class="addr" id="addr"></span></div>
+ <img class="gl" id="gl" alt="">
 </div></div>
 <script>
-if (new URLSearchParams(location.search).get('t') === 'light') document.getElementById('w').classList.add('light');
-if(new URLSearchParams(location.search).get('og'))document.getElementById('b').classList.add('og')</script>
+const q = new URLSearchParams(location.search);
+if (q.get('t') === 'light') document.getElementById('w').classList.add('light');
+const V = {
+  christmas: { name: 'Christmas', yr: '2026', glyph: 'glyph-christmas.svg', addr: 'dev.express/deals' },
+  'new-year': { name: 'New Year', yr: '2027', glyph: 'glyph-new-year.svg', addr: 'dev.express/deals' },
+  general: { name: '', yr: '', glyph: 'glyph-deals.svg', addr: 'dev.express/deals' },
+  'black-friday': { name: 'Black Friday', yr: '2026', glyph: 'glyph-bf.svg', addr: 'dev.express/black-friday' },
+};
+const v = V[q.get('v')] || V[document.documentElement.dataset.default] || V.general;
+const t1 = document.getElementById('t1');
+t1.innerHTML = (v.name ? `<span>${v.name}</span>` : '') + '<span class="dd">Dev Deals</span>';
+if (!v.name) t1.classList.add('one');
+document.getElementById('addr').textContent = v.addr;
+document.getElementById('gl').src = v.glyph;
+const yr = document.getElementById('yr'); yr.textContent = v.yr; yr.hidden = !v.yr;
+// A few small marks in the empty corners, in the season's colours.
+const D = [['*', 28, 18, 28, 'c', -14], ['*', 1236, 360, 26, 'cb', 16], ['*', 840, 344, 24, 'c', 10]];
+document.getElementById('deco').innerHTML = D.map(([t, x, y, s, cl, r]) => `<span class="c ${cl}" style="left:${x}px;top:${y}px;font-size:${s}px;transform:rotate(${r}deg)">${t}</span>`).join('');
+document.fonts.ready.then(() => {
+  // Long names shrink to leave Glyph his room; the year sits just past the end of the first line.
+  const b = document.getElementById('b').getBoundingClientRect();
+  const room = 1280 - 76 - 76 - 300 - 48;
+  const yw = v.yr ? yr.getBoundingClientRect().width + 22 : 0;
+  const first = t1.firstElementChild.getBoundingClientRect().width;
+  const k = Math.min(1, room / t1.scrollWidth, v.yr ? (room + 40 - yw) / first : 1);
+  if (k < 1) t1.style.fontSize = `${Math.floor(parseFloat(getComputedStyle(t1).fontSize) * k)}px`;
+  if (v.yr) { const s = t1.firstElementChild.getBoundingClientRect(); yr.style.left = `${Math.round(s.right - b.left + 22)}px`; yr.style.top = `${Math.round(s.top - b.top + 30)}px`; }
+  document.body.dataset.ready = '1';
+});
+</script>
