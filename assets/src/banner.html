@@ -17,8 +17,12 @@
 .p{color:#ff7a1a}.m{color:#9b8e80}.cur{display:inline-block;width:11px;height:20px;background:#fbf3e6;vertical-align:-4px}
 .by{margin-top:18px;font:700 19px/1 'JetBrains Mono',monospace;color:#ff7a1a}.gl{position:absolute;right:26px;bottom:8px;width:132px;height:132px;transform:rotate(6deg)}
 .og{height:640px}.og .gl{width:170px;height:170px;right:40px;bottom:30px}.og .l{top:190px}.og .pt{font-size:104px}.og .yr{left:630px;top:162px;font-size:38px}.og .pun{font-size:44px;margin-top:44px}.og .s{font-size:40px;max-width:640px}.og .win{top:250px;right:48px}.og .x{display:none}
+/* Padded and rounded so the card sits clear of the page edge on GitHub's light and dark themes: banner.html?t=light */
+.gl{z-index:2}.w .gl{right:44px;bottom:22px}.w{display:inline-block;padding:28px;background:#0d1117}.w.light{background:#ffffff}
+.w .b{border-radius:26px;box-shadow:0 0 0 1px rgba(255,255,255,.07)}.w.light .b{box-shadow:none}
 </style>
-<div class="b" id="b">
+<div class="w" id="w"><div class="b" id="b">
+ <img class="gl" src="glyph-bf.svg" alt="">
  <span class="c" style="left:22px;top:14px;font-size:28px;color:#ff4f93;transform:rotate(-14deg)">%</span>
  <span class="c" style="left:760px;top:20px;font-size:26px;color:#ffd166;transform:rotate(12deg)">{ }</span>
  <span class="c x" style="left:744px;top:338px;font-size:32px;color:#ffd166;transform:rotate(18deg)">%</span>
@@ -31,6 +35,7 @@
  <div class="win"><div class="bar"><i></i><i></i><i></i><span>~/deals</span></div><div class="tc"><span class="p">$</span> deals --discount=max
 <span class="m">&gt;</span> coffee is still full price, sorry
 <span class="p">$</span> <span class="cur"></span></div></div>
-</div>
-<img class="gl" src="glyph-bf.svg" alt="">
-<script>if(new URLSearchParams(location.search).get('og'))document.getElementById('b').classList.add('og')</script>
+</div></div>
+<script>
+if (new URLSearchParams(location.search).get('t') === 'light') document.getElementById('w').classList.add('light');
+if(new URLSearchParams(location.search).get('og'))document.getElementById('b').classList.add('og')</script>

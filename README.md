@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026"><img src="assets/banner.png" alt="Black Friday 2026 deals on AI and developer tools, by dev.express" width="100%"></a>
+<a href="https://dev.express/black-friday/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png"><img src="assets/banner.png" alt="Black Friday 2026 deals on AI and developer tools, by dev.express" width="100%"></picture></a>
 
 # Black Friday Deals by [dev.express](https://dev.express/?utm_source=github&utm_medium=referral&utm_campaign=black-friday-2026)
 
