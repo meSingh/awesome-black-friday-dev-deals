@@ -51,7 +51,7 @@ Never listed: general retail (clothing, watches, beauty, household goods), gambl
 |---|---|---|
 | "is live" | The deal is in the README and on dev.express. A pull request is merged; a form issue is closed | Nothing. A star or a share is welcome; your listing stays either way |
 | "nearly there" | A line is missing or malformed | Edit your file in the pull request (Files changed, the three dots, Edit file), or edit your issue if you used the form; it gets looked at again by itself |
-| "nearly in" | Everything looks right, but the link would not open automatically | Nothing; the maintainer opens the page and lists it |
+| "nearly in" | Everything looks right, but the link would not open automatically | Nothing; you will get a reply once the maintainer has looked |
 | "not one for this list" | The deal breaks a rule | Reply there if you think we got it wrong |
 
 ## Changing a deal that is already listed

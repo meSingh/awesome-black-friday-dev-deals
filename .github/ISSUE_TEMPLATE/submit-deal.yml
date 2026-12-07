@@ -1,5 +1,5 @@
 name: Submit a deal
-description: Add a Black Friday 2026 deal. It is free, and most deals go live within the hour.
+description: Add a Black Friday 2026 deal. It is free.
 title: "Deal: "
 labels: ["deal-submission"]
 body:
