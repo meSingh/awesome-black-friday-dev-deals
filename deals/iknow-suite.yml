@@ -1,10 +1,10 @@
 name: iKnow Suite (iKnowMyMac + iKnowMyDisplay)
-url: https://iknowmymac.com/
+url: https://iknowmymac.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026
 category: Mac and desktop apps
-discount: 25% off both apps, $5.99 instead of $7.99
+discount: Christmas and New Year deal, both apps $9.99 one time (2 Macs $17.99, 5 Macs $29.99), no code needed
 code:
-starts: 2026-11-27
-ends: 2026-12-01
+starts: 2026-12-15
+ends: 2027-01-01
 description: Two Apple silicon menu bar apps: Mac activity with history, and the display controls macOS hides
 image: https://iknowmymac.com/opengraph-image?2f59d404e28d4715
 logo: https://iknowmymac.com/icon.png
